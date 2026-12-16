@@ -1,43 +1,71 @@
-# B-link
+<p align="center"><a href="README.md">English</a> &nbsp; · &nbsp; <strong>Türkçe</strong> &nbsp; · &nbsp; <a href="README.ru.md">Русский</a></p>
 
-**Sade arayüz. Tek EXE. Yedi Gate.**
+<p align="center">
+  <img src="assets/cover-tr.png" alt="DigiCodes B-link · Windows için DPI aşma aracı · Tek EXE, yedi Gate, üç dil" width="100%">
+</p>
 
-[DigiCodes](https://github.com/digicodes) tarafından hazırlanan, Türkçe, İngilizce ve Rusça arayüz seçenekli küçük bir Windows uygulaması.
+<p align="center">
+  <a href="https://github.com/digicodes/B-link/releases/latest/download/B-link-Windows-x64.zip"><img src="assets/download-tr.png" width="221" alt="Windows x64 için B-link indir"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/digicodes/B-link/releases/latest">Sürüm notları</a> &nbsp; · &nbsp;
+  <a href="https://github.com/digicodes/B-link/releases/latest/download/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
+  <a href="https://buymeacoffee.com/digicodes">Bizi destekleyin</a>
+</p>
 
-[Windows x64 için indir](https://github.com/digicodes/B-link/releases/latest/download/B-link-Windows-x64.zip) · [English](README.md) · [Русский](README.ru.md) · [Bizi destekleyin](https://buymeacoffee.com/digicodes)
+**B-link**, internet sağlayıcınızın derin paket incelemesi (DPI) yoluyla uyguladığı erişim kısıtlamalarına karşı farklı ayarlar denemenizi sağlar. Bir **Gate** seçip **AÇ** düğmesine basarak başlayabilirsiniz. Uygulama bilgisayarınızda çalışır. IP adresinizi gizlemez ve VPN tüneli oluşturmaz.
 
-![B-link arayüzü](B-link-off.png)
+## İlk kullanım
 
-## Kullanım
+**64 bit Windows**, **.NET Framework 4.8** ve yönetici izni gerekir. B-link ücretsizdir, kurulum gerektirmez.
 
-1. [Releases](https://github.com/digicodes/B-link/releases/latest) bölümünden ZIP dosyasını indirip çıkartın.
-2. Eski B-link açıksa tamamen kapatın. **B-link.exe** dosyasını çalıştırıp Windows yönetici iznini onaylayın.
-3. Gate seçicisine tıklayarak bir Gate seçin ve **AÇ** tuşuna basın.
-4. Gate değiştirmek için önce **KAPAT** tuşuna basın.
+1. **B-link-Windows-x64.zip** arşivini çıkarın. İçindeki **B-link.exe** dosyasını çalıştırıp Windows’un yönetici izni isteğini onaylayın.
+2. Sağ üstteki dil koduna tıklayıp **Türkçe** seçeneğini belirleyin. İlk denemede **Gate 1** seçiliyken **AÇ** düğmesine basın.
+3. Kart yeşile dönünce erişmek istediğiniz siteyi veya uygulamayı yeniden açın. Farklı bir ayar denemek için **KAPAT** düğmesine basın, başka bir **Gate** seçip tekrar **AÇ** düğmesine basın.
 
-İndirme ZIP'inde yalnızca **B-link.exe** bulunur. Gereken çalışma dosyaları uygulama açıkken `%LOCALAPPDATA%\B-link\Runtime` içine çıkartılır. Ayrı kurulum veya Python gerekmez.
+<p align="center">
+  <img src="B-link-off.png" width="44%" alt="B-link kapalıyken Gate 1 seçili"> &nbsp;
+  <img src="B-link-on.png" width="44%" alt="B-link açıkken süre sayacı ve KAPAT düğmesi">
+</p>
 
-## Özellikler
+Yeşil kart, bağlantı motorunun çalıştığını gösterir. Siteye erişimi tarayıcınızdan veya uygulamanızdan kontrol edebilirsiniz. B-link son seçtiğiniz Gate’i ve dili hatırlar.
 
-- Yedi Gate; Gate 1 varsayılan seçenektir.
-- Hatırlanan Türkçe, İngilizce ve Rusça dil seçimi.
-- Kapalıyken kırmızı, yerel motor başlatıldığında mint yeşili bağlantı kartı.
-- Beyaz AÇ/KAPAT tuşu ve çalışma süresi sayacı.
-- Üzerine gelince yeşile dönen, kalbi atan küçük destek butonu.
-- Alt satırda GitHub bağlantıları ve otomatik güncellenen yıl bilgisi.
+## YouTube, Discord ve ağ uyumluluğu
 
-![B-link açık](B-link-on.png)
+YouTube’da ana sayfanın yüklenmesi, videoların da sorunsuz oynayacağı anlamına gelmez. Kısa bir video açıp oynatmayı kontrol edin. Discord’da ise mesajlaşmayı ve bir ses kanalına bağlanmayı ayrı ayrı deneyin.
 
-## Uyumluluk
+Yedi Gate ayarı Türkiye’deki bağlantılar için hazırlandı. [OONI ve RKS Global’in 2024 raporuna](https://ooni.org/post/2024-russia-report/#social-networks-and-youtube) göre Rusya’da YouTube’a erişim ağdan ağa değişebiliyordu. **B-link henüz Rusya’daki ağlarda test edilmedi.** Sonuç, sağlayıcının kullandığı filtreleme yöntemine bağlıdır.
 
-B-link bir **VPN değildir**; uzak çıkış IP'si veya VPN tüneli sağlamaz. Yeşil kart yerel motorun başladığını gösterir, belirli bir siteye erişildiğini doğrulamaz. Sonuçlar sağlayıcıya, ağa ve filtreleme yöntemine bağlıdır. Gerekirse farklı Gate deneyin.
+## Sık sorulan sorular
 
-Gate ayarları Türkiye bağlantıları için seçilmiştir. Rusça arayüz, Rusya'daki erişim kısıtlamalarından etkilenenler dahil Rusça konuşan kullanıcılar için sunulur; Rusya ağlarında uyumluluk doğrulanmamıştır. YouTube, Discord veya her hizmete erişim garantisi verilmez.
+<details>
+<summary><strong>B-link bir VPN mi?</strong></summary>
 
-## Destek
+Hayır. Her Gate, bilgisayarınızda uygulanan bir ayar grubudur. Gate seçerek sunucu veya ülke değiştirmezsiniz. B-link trafiğinizi uzak bir VPN sunucusundan geçirmez, IP adresinizi gizlemez ve ek şifreleme sağlamaz.
 
-B-link ücretsiz indirilebilir. Yararlı bulduysanız [Buy Me a Coffee üzerinden DigiCodes'u destekleyebilir](https://buymeacoffee.com/digicodes), projeye yıldız verebilir veya [Issues](https://github.com/digicodes/B-link/issues) bölümünde geri bildirim paylaşabilirsiniz.
+</details>
 
-## Bileşenler
+<details>
+<summary><strong>Gate seçeneği neden gri görünüyor?</strong></summary>
 
-Özel masaüstü arayüzü, [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) ve [WinDivert](https://github.com/basil00/WinDivert) bileşenlerini kullanır. Üçüncü taraf hakları ve lisansları korunur; [bildirim dosyasına](THIRD-PARTY-NOTICES.txt) ve lisans metinlerine bakın. Panel kaynakları ve bildirimleri uygulamaya gömülüdür; lisans/kaynak menüsünden dışarı aktarılabilir.
+Önce **KAPAT** düğmesine basın. Ardından kartın altındaki Gate numarasına tıklayarak listeyi açın. B-link’i Windows’un bildirim alanındaki simgesinden de açıp kapatabilirsiniz.
+
+</details>
+
+<details>
+<summary><strong>EXE hangi dosyaları nereye çıkarıyor?</strong></summary>
+
+ZIP’te yalnızca **B-link.exe** bulunur. **AÇ** düğmesine bastığınızda uygulama, gereken ağ bileşenlerini `%LOCALAPPDATA%\B-link\Runtime` klasörüne çıkarır. Ağ sürücüsünün çalışması için yönetici izni gerekir. B-link durdurulduğunda geçici dosyaları temizler. Kullanımda kalan dosyaların silinmesini bir sonraki Windows başlangıcına planlar.
+
+</details>
+
+## Geri bildirim ve destek
+
+[Sorun bildirirken](https://github.com/digicodes/B-link/issues/new) Windows sürümünüzü, Gate numarasını, denediğiniz hizmeti ve sonucu yazın. Örneğin “Windows 11’de Gate 2 ile YouTube açılıyor ama videolar başlamıyor.”
+
+B-link işinize yaradıysa [Buy Me a Coffee üzerinden DigiCodes’u destekleyebilir](https://buymeacoffee.com/digicodes) veya projeye yıldız verebilirsiniz.
+
+---
+
+**[DigiCodes](https://github.com/digicodes) · Bileşenler ve lisanslar**  
+B-link, [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) ve [WinDivert](https://github.com/basil00/WinDivert) kullanır. [Üçüncü taraf bildirimlerini](THIRD-PARTY-NOTICES.txt) inceleyebilirsiniz. Panelin kaynak kodunu ve lisansları dışarı aktarmak için bildirim alanındaki B-link simgesine sağ tıklayıp **Lisanslar ve kaynaklar** seçeneğini açın.
