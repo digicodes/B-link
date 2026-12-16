@@ -1,0 +1,29 @@
+﻿﻿Linkora 1.2 — Independent Windows panel, modified 16 December 2026.
+Panel source under Apache 2.0 (LICENSE-goodbyedpi.txt).
+Bundled unchanged from user-provided Dumansiz.zip, x86_64 directory.
+GoodbyeDPI v0.2.3rc3 (ValdikSS) https://github.com/ValdikSS/GoodbyeDPI
+WinDivert 2.2 family (Basil) https://github.com/basil00/WinDivert
+See accompanying license texts. Original package provenance not verified.
+Profiles from Dumansiz/turkey_dnsredir.cmd and all six turkey_dnsredir_alternative*_superonline.cmd files.
+Rebuild with source/build.cmd after replacing components if desired.
+SHA-256
+6110bfa44667405179c3e15e12af1b62037e447ed59b054b19042032995e6c7e  WinDivert.dll
+e69b5ba3f0cd6cfb2983e442636e7f0b342b61b15264b0328317d4559c82cf50  WinDivert64.sys
+8d412b094bb9c137ff25ba9a794d1122ecc84bb776debff6c249723a13cc31cd  goodbyedpi.exe
+
+1.2.1 packaging update: runtime extraction moved to LocalAppData; licenses and panel sources embedded with an export action. Original network binaries and profiles unchanged.
+GoodbyeDPI source: https://github.com/ValdikSS/GoodbyeDPI
+WinDivert source: https://github.com/basil00/WinDivert
+The bundled binary provenance remains unverified; this packaging change does not certify commercial distribution compliance.
+
+B-link 1.3 UI update by Digicodes, 16 December 2026. Original third-party network binaries and command options unchanged. The Digicodes copyright statement applies to original panel work; third-party notices and licenses remain in effect.
+
+B-link 1.3.1: connection card widened symmetrically; Gate picker moved below; Gate and language buttons use text-only styling. Network engine unchanged.
+
+B-link 1.3.2: custom-drawn controls replace native buttons; explicit parent-background painting and GDI+ text; borderless window with close, minimize and header drag. Network binaries and command presets unchanged.
+
+B-link 1.3.3: red inactive card, logo-matching mint active card after engine confirmation, and white Stop control. Network engine and seven command presets unchanged.
+
+B-link 1.4.0: Turkish, English and Russian localization; remembered language selection; footer support/repository/Digicodes links. Network binaries and preset commands unchanged.
+
+B-link 1.4.5 by DigiCodes: TR/EN/RU interface, click-only Gate selection, animated support control, automatically updated copyright year and live GitHub profile/repository links. Original engine binaries and seven command presets remain unchanged.
