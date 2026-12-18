@@ -17,12 +17,6 @@
 
 **B-link** helps you try different settings when your network filters traffic using deep packet inspection (DPI). Choose a **Gate** and start it from one panel. B-link runs locally on Windows. It leaves your public IP address visible and does not create a VPN tunnel.
 
-## Linux beta
-
-The 64-bit Debian/Ubuntu package uses a different engine. Gate numbers do not correspond to Windows. It handles local TCP web traffic on ports 80 and 443. UDP traffic and Discord voice are not supported. The seven Gates, a local HTTP connection and cleanup were tested in a virtual machine. **Real-network performance and distribution compatibility remain unverified.**
-
-Install the downloaded file with `sudo apt install ./B-link-Linux-amd64-Beta.deb`, then start B-link from the applications menu. A graphical PolicyKit authentication agent and a compatible Linux kernel are needed. [Release notes](https://github.com/digicodes/B-link/releases/tag/v1.4.5)
-
 ## Get started
 
 You’ll need **32-bit or 64-bit Windows**, **.NET Framework 4.8** and administrator access. B-link is free and needs no installer.
