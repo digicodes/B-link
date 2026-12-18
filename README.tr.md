@@ -27,7 +27,7 @@
 
 **32 veya 64 bit Windows**, **.NET Framework 4.8** ve yönetici izni gerekir. B-link ücretsizdir, kurulum gerektirmez.
 
-1. **B-link-Windows-x64.zip** arşivini çıkarın. İçindeki **B-link.exe** dosyasını çalıştırıp Windows’un yönetici izni isteğini onaylayın.
+1. Windows sürümünüze uygun ZIP arşivini çıkarın. İçindeki **B-link.exe** dosyasını çalıştırıp Windows’un yönetici izni isteğini onaylayın.
 2. Sağ üstteki dil koduna tıklayıp **Türkçe** seçeneğini belirleyin. İlk denemede **Gate 1** seçiliyken **AÇ** düğmesine basın.
 3. Kart yeşile dönünce erişmek istediğiniz siteyi veya uygulamayı yeniden açın. Farklı bir ayar denemek için **KAPAT** düğmesine basın, başka bir **Gate** seçip tekrar **AÇ** düğmesine basın.
 
@@ -42,7 +42,7 @@ Yeşil kart, bağlantı motorunun çalıştığını gösterir. Siteye erişimi 
 
 YouTube’da ana sayfanın yüklenmesi, videoların da sorunsuz oynayacağı anlamına gelmez. Kısa bir video açıp oynatmayı kontrol edin. Discord’da ise mesajlaşmayı ve bir ses kanalına bağlanmayı ayrı ayrı deneyin.
 
-Yedi Gate ayarı Türkiye’deki bağlantılar için hazırlandı. [OONI ve RKS Global’in 2024 raporuna](https://ooni.org/post/2024-russia-report/#social-networks-and-youtube) göre Rusya’da YouTube’a erişim ağdan ağa değişebiliyordu. **B-link henüz Rusya’daki ağlarda test edilmedi.** Sonuç, sağlayıcının kullandığı filtreleme yöntemine bağlıdır.
+Windows Gate ayarları Türkiye’deki bağlantılar için hazırlandı. [OONI ve RKS Global’in 2024 raporuna](https://ooni.org/post/2024-russia-report/#social-networks-and-youtube) göre Rusya’da YouTube’a erişim ağdan ağa değişebiliyordu. **B-link henüz Rusya’daki ağlarda test edilmedi.** Sonuç, sağlayıcının kullandığı filtreleme yöntemine bağlıdır.
 
 ## Sık sorulan sorular
 
