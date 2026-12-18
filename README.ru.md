@@ -13,7 +13,7 @@
   <a href="https://buymeacoffee.com/digicodes">Поддержать проект</a>
 </p>
 
-<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32-bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64-bit · Бета</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
+<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32-bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64-bit · Бета</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/tag/android-v0.1.1"><strong>Android · Тест</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
 
 **B-link** помогает подобрать настройки для обхода ограничений, если провайдер фильтрует трафик с помощью глубокого анализа пакетов (DPI). Выберите режим **Gate** и нажмите **ВКЛЮЧИТЬ**. Приложение работает на вашем компьютере, не скрывает IP-адрес и не создаёт VPN-туннель.
 
