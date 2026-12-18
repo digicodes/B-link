@@ -27,7 +27,7 @@ Install the downloaded file with `sudo apt install ./B-link-Linux-amd64-Beta.deb
 
 You’ll need **32-bit or 64-bit Windows**, **.NET Framework 4.8** and administrator access. B-link is free and needs no installer.
 
-1. Extract **B-link-Windows-x64.zip** and run **B-link.exe**. Approve the Windows administrator prompt.
+1. Extract the ZIP for your Windows version and run **B-link.exe**. Approve the Windows administrator prompt.
 2. Click the language code in the top right to choose **English**. Start with **Gate 1** and click **START**.
 3. When the card turns green, reopen the site or app you want to use. To try a different setting, click **STOP**, select another **Gate**, then click **START** again.
 
@@ -42,7 +42,7 @@ The green card means the local engine is running. To check access, try the servi
 
 A page can load even when streaming or voice calls fail. On YouTube, check that a video plays without stalling. On Discord, test text chat and a voice channel separately.
 
-The seven Gates were configured for networks in Türkiye. [OONI and RKS Global reported](https://ooni.org/post/2024-russia-report/#social-networks-and-youtube) that YouTube performance in Russia varied by network in 2024. **B-link hasn’t been tested on Russian networks.** Results depend on how your provider filters traffic.
+The Windows Gates were configured for networks in Türkiye. [OONI and RKS Global reported](https://ooni.org/post/2024-russia-report/#social-networks-and-youtube) that YouTube performance in Russia varied by network in 2024. **B-link hasn’t been tested on Russian networks.** Results depend on how your provider filters traffic.
 
 ## Common questions
 
