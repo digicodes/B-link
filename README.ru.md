@@ -13,11 +13,19 @@
   <a href="https://buymeacoffee.com/digicodes">Поддержать проект</a>
 </p>
 
+<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32-bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64-bit · Бета</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
+
 **B-link** помогает подобрать настройки для обхода ограничений, если провайдер фильтрует трафик с помощью глубокого анализа пакетов (DPI). Выберите режим **Gate** и нажмите **ВКЛЮЧИТЬ**. Приложение работает на вашем компьютере, не скрывает IP-адрес и не создаёт VPN-туннель.
+
+## Бета-версия Linux
+
+Пакет для 64-битных систем Debian/Ubuntu использует другой механизм. Номера Gate не соответствуют режимам Windows. Обрабатывается локальный TCP-веб-трафик на портах 80 и 443. UDP и голосовая связь Discord не поддерживаются. Семь режимов, локальное HTTP-соединение и очистка правил проверены в виртуальной машине. **Работа в реальных сетях и различных дистрибутивах пока не подтверждена.**
+
+Установите скачанный файл командой `sudo apt install ./B-link-Linux-amd64-Beta.deb` и запустите B-link из меню приложений. Необходимы графический агент PolicyKit и совместимое ядро Linux. [Описание выпуска](https://github.com/digicodes/B-link/releases/tag/v1.4.5)
 
 ## Первый запуск
 
-Вам понадобятся **64-разрядная Windows**, **.NET Framework 4.8** и права администратора. B-link бесплатен и не требует установки.
+Вам понадобятся **32- или 64-разрядная Windows**, **.NET Framework 4.8** и права администратора. B-link бесплатен и не требует установки.
 
 1. Распакуйте **B-link-Windows-x64.zip**, запустите **B-link.exe** и подтвердите запрос прав администратора.
 2. Нажмите на код языка в правом верхнем углу и выберите **Русский**. Для начала выберите **Gate 1** и нажмите **ВКЛЮЧИТЬ**.
