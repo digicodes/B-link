@@ -17,12 +17,6 @@
 
 **B-link**, internet sağlayıcınızın derin paket incelemesi (DPI) yoluyla uyguladığı erişim kısıtlamalarına karşı farklı ayarlar denemenizi sağlar. Bir **Gate** seçip **AÇ** düğmesine basarak başlayabilirsiniz. Uygulama bilgisayarınızda çalışır. IP adresinizi gizlemez ve VPN tüneli oluşturmaz.
 
-## Linux beta
-
-64 bit Debian/Ubuntu paketi farklı bir motor kullanır. Gate numaraları Windows ile aynı ayarları ifade etmez. Yerel TCP web trafiğini 80 ve 443 numaralı bağlantı noktalarında işler. UDP ve Discord ses bağlantısı desteklenmez. Yedi Gate, yerel HTTP bağlantısı ve temizlik sanal makinede test edildi. **Gerçek ağlarda ve farklı dağıtımlarda çalışma henüz doğrulanmadı.**
-
-İndirdiğiniz dosyayı `sudo apt install ./B-link-Linux-amd64-Beta.deb` komutuyla kurup uygulamalar menüsünden B-link’i açın. Grafiksel PolicyKit kimlik doğrulama uygulaması ve uyumlu Linux çekirdeği gerekir. [Sürüm notları](https://github.com/digicodes/B-link/releases/tag/v1.4.5)
-
 ## İlk kullanım
 
 **32 veya 64 bit Windows**, **.NET Framework 4.8** ve yönetici izni gerekir. B-link ücretsizdir, kurulum gerektirmez.
