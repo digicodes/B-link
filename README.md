@@ -13,11 +13,19 @@
   <a href="https://buymeacoffee.com/digicodes">Support B-link</a>
 </p>
 
+<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32-bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64-bit · Beta</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
+
 **B-link** helps you try different settings when your network filters traffic using deep packet inspection (DPI). Choose a **Gate** and start it from one panel. B-link runs locally on Windows. It leaves your public IP address visible and does not create a VPN tunnel.
+
+## Linux beta
+
+The 64-bit Debian/Ubuntu package uses a different engine. Gate numbers do not correspond to Windows. It handles local TCP web traffic on ports 80 and 443. UDP traffic and Discord voice are not supported. The seven Gates, a local HTTP connection and cleanup were tested in a virtual machine. **Real-network performance and distribution compatibility remain unverified.**
+
+Install the downloaded file with `sudo apt install ./B-link-Linux-amd64-Beta.deb`, then start B-link from the applications menu. A graphical PolicyKit authentication agent and a compatible Linux kernel are needed. [Release notes](https://github.com/digicodes/B-link/releases/tag/v1.4.5)
 
 ## Get started
 
-You’ll need **64-bit Windows**, **.NET Framework 4.8** and administrator access. B-link is free and needs no installer.
+You’ll need **32-bit or 64-bit Windows**, **.NET Framework 4.8** and administrator access. B-link is free and needs no installer.
 
 1. Extract **B-link-Windows-x64.zip** and run **B-link.exe**. Approve the Windows administrator prompt.
 2. Click the language code in the top right to choose **English**. Start with **Gate 1** and click **START**.
