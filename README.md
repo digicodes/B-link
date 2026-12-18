@@ -13,7 +13,7 @@
   <a href="https://buymeacoffee.com/digicodes">Support B-link</a>
 </p>
 
-<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32-bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64-bit · Beta</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
+<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32-bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64-bit · Beta</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/tag/android-v0.1.1"><strong>Android · Test</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
 
 **B-link** helps you try different settings when your network filters traffic using deep packet inspection (DPI). Choose a **Gate** and start it from one panel. B-link runs locally on Windows. It leaves your public IP address visible and does not create a VPN tunnel.
 
