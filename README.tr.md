@@ -13,7 +13,7 @@
   <a href="https://buymeacoffee.com/digicodes">Bizi destekleyin</a>
 </p>
 
-<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32 bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64 bit · Beta</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
+<p align="center"><a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Windows-x86.zip"><strong>Windows 32 bit</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/B-link-Linux-amd64-Beta.deb"><strong>Linux 64 bit · Beta</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/tag/android-v0.1.1"><strong>Android · Test</strong></a> &nbsp; · &nbsp; <a href="https://github.com/digicodes/B-link/releases/download/v1.4.5/SHA256SUMS-additional.txt">SHA-256</a></p>
 
 **B-link**, internet sağlayıcınızın derin paket incelemesi (DPI) yoluyla uyguladığı erişim kısıtlamalarına karşı farklı ayarlar denemenizi sağlar. Bir **Gate** seçip **AÇ** düğmesine basarak başlayabilirsiniz. Uygulama bilgisayarınızda çalışır. IP adresinizi gizlemez ve VPN tüneli oluşturmaz.
 
